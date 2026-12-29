@@ -1,0 +1,30 @@
+Subject: ARM: dts: BCM5301X: add Netgear XR300
+
+---
+diff --git a/arch/arm/boot/dts/broadcom/Makefile b/arch/arm/boot/dts/broadcom/Makefile
+index 0f3bb98..e0f1935 100644
+--- a/arch/arm/boot/dts/broadcom/Makefile
++++ b/arch/arm/boot/dts/broadcom/Makefile
+@@ -93,6 +93,7 @@ dtb-$(CONFIG_ARCH_BCM_5301X) += \
+ 	bcm47094-luxul-xwr-3150-v1.dtb \
+ 	bcm47094-netgear-r6400-v2.dtb \
+ 	bcm47094-netgear-r6700-v3.dtb \
++	bcm47094-netgear-xr300.dtb \
+ 	bcm47094-netgear-r8500.dtb \
+ 	bcm47094-phicomm-k3.dtb \
+ 	bcm53015-meraki-mr26.dtb \
+diff --git a/arch/arm/boot/dts/broadcom/bcm47094-netgear-xr300.dts b/arch/arm/boot/dts/broadcom/bcm47094-netgear-xr300.dts
+new file mode 100644
+index 0000000..07d4bb2
+--- /dev/null
++++ b/arch/arm/boot/dts/broadcom/bcm47094-netgear-xr300.dts
+@@ -0,0 +1,7 @@
++// SPDX-License-Identifier: GPL-2.0-or-later OR MIT
++#include "bcm47094-netgear-r6400-v2.dts"
++
++/ {
++	compatible = "netgear,xr300", "netgear,r6400-v2", "netgear,r6400", "brcm,bcm47094", "brcm,bcm4708";
++	model = "Netgear XR300";
++};
+-- 
+2.47.3

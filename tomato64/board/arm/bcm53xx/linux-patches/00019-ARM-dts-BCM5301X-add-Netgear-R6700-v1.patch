@@ -1,0 +1,30 @@
+Subject: ARM: dts: BCM5301X: add Netgear R6700 v1
+
+---
+diff --git a/arch/arm/boot/dts/broadcom/Makefile b/arch/arm/boot/dts/broadcom/Makefile
+index bbf7b96..f5679ac 100644
+--- a/arch/arm/boot/dts/broadcom/Makefile
++++ b/arch/arm/boot/dts/broadcom/Makefile
+@@ -73,6 +73,7 @@ dtb-$(CONFIG_ARCH_BCM_5301X) += \
+ 	bcm4709-asus-rt-ac87u.dtb \
+ 	bcm4709-buffalo-wxr-1900dhp.dtb \
+ 	bcm4709-linksys-ea9200.dtb \
++	bcm4709-netgear-r6700-v1.dtb \
+ 	bcm4709-netgear-r6900.dtb \
+ 	bcm4709-netgear-r7000.dtb \
+ 	bcm4709-netgear-r7900.dtb \
+diff --git a/arch/arm/boot/dts/broadcom/bcm4709-netgear-r6700-v1.dts b/arch/arm/boot/dts/broadcom/bcm4709-netgear-r6700-v1.dts
+new file mode 100644
+index 0000000..064b2da
+--- /dev/null
++++ b/arch/arm/boot/dts/broadcom/bcm4709-netgear-r6700-v1.dts
+@@ -0,0 +1,7 @@
++// SPDX-License-Identifier: GPL-2.0-or-later OR MIT
++#include "bcm4709-netgear-r7000.dts"
++
++/ {
++	compatible = "netgear,r6700-v1", "netgear,r7000", "brcm,bcm4709", "brcm,bcm4708";
++	model = "Netgear R6700 V1";
++};
+-- 
+2.47.3

@@ -1,0 +1,30 @@
+Subject: ARM: dts: BCM5301X: add Linksys EA6700
+
+---
+diff --git a/arch/arm/boot/dts/broadcom/Makefile b/arch/arm/boot/dts/broadcom/Makefile
+index ce48a48..bbf7b96 100644
+--- a/arch/arm/boot/dts/broadcom/Makefile
++++ b/arch/arm/boot/dts/broadcom/Makefile
+@@ -55,6 +55,7 @@ dtb-$(CONFIG_ARCH_BCM_5301X) += \
+ 	bcm4708-linksys-ea6300-v1.dtb \
+ 	bcm4708-linksys-ea6400.dtb \
+ 	bcm4708-linksys-ea6500-v2.dtb \
++	bcm4708-linksys-ea6700.dtb \
+ 	bcm4708-linksys-ea6900.dtb \
+ 	bcm4708-luxul-xap-1510.dtb \
+ 	bcm4708-luxul-xwc-1000.dtb \
+diff --git a/arch/arm/boot/dts/broadcom/bcm4708-linksys-ea6700.dts b/arch/arm/boot/dts/broadcom/bcm4708-linksys-ea6700.dts
+new file mode 100644
+index 0000000..aa2861f
+--- /dev/null
++++ b/arch/arm/boot/dts/broadcom/bcm4708-linksys-ea6700.dts
+@@ -0,0 +1,7 @@
++// SPDX-License-Identifier: GPL-2.0-or-later OR MIT
++#include "bcm4708-linksys-ea6500-v2.dts"
++
++/ {
++	compatible = "linksys,ea6700", "linksys,ea6500-v2", "brcm,bcm4708";
++	model = "Linksys EA6700";
++};
+-- 
+2.47.3

@@ -66,6 +66,16 @@ var bcm53xxDevices = {
 	'Linksys EA9500': 'linksys-panamera',
 	'Netgear R8500': 'netgear-r8500',
 	'Phicomm K3': 'phicomm-k3',
+	'Buffalo WZR-1166DHP': 'buffalo-wzr-1166dhp',
+	'Buffalo WZR-1166DHP2': 'buffalo-wzr-1166dhp2',
+	'D-Link DIR-868L': 'dlink-dir-868l',
+	'Linksys EA6400': 'linksys-ea6400',
+	'Linksys EA6700': 'linksys-ea6700',
+	'Linksys EA6900': 'linksys-ea6900',
+	'Netgear R6700 V1': 'netgear-r6700-v1',
+	'Netgear R6700v3': 'netgear-r6700-v3',
+	'Netgear R6900': 'netgear-r6900',
+	'Netgear XR300': 'netgear-xr300',
 	'D-Link DWL-8610AP': 'dlink-dwl-8610ap'
 };
 

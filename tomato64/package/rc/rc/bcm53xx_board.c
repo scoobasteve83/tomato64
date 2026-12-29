@@ -289,7 +289,7 @@ static void wl1_5g_defaults(void)
  */
 void bcm53xx_board_defaults(void)
 {
-	if (dt_compatible("netgear,r7000") || dt_compatible("netgear,r6400"))
+	if (dt_compatible("netgear,r7000") || dt_compatible("netgear,r6900") || dt_compatible("netgear,r6400"))
 		wl1_5g_defaults();
 
 	/* R6400: wl0 is a BCM4331, 802.11n only. As in FreshTomato, do not have
